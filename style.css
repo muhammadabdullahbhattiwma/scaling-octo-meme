@@ -1,0 +1,175 @@
+*{
+    padding: 0px;
+    margin: 0px;
+
+
+}
+
+#nav-bar {
+    background: linear-gradient(to right, black, blue);         /* Defines the width */
+    height: 60px;  
+    margin-top: 0px;
+    position: fixed;
+    display: block;
+    width: 100%;
+    z-index: 100;
+}
+
+
+.Hero-Name{
+    cursor: pointer;
+    font-size: 30px;
+    display: inline;
+    position: absolute;
+    color: white;
+    margin-top: 10px;
+    margin-left: 20px;
+    transition: all;
+    transition-duration: 0.3s;
+
+    /* background: linear-gradient(to right, white , blue); */
+}
+
+.Buttons{
+    color: white;
+    font-weight: 900;
+    text-decoration: none;
+    font-size: 20;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-right: 50px;
+    /* margin-top: 50px; */
+    gap: 50px;
+}
+.nav-buttons{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.home{
+    margin-top: 25px;
+    color: white;
+    transition: all;
+    transition-duration: 0.3s;
+    height: 20px;
+}
+
+.login{
+    margin-top: 25px;
+    color: white;
+    transition: all;
+    transition-duration: 0.3s;
+    height: 20px;
+
+}
+
+.Contacts{
+    color: white;
+    margin-top: 25px;
+    transition: all;
+    transition-duration: 0.3s;
+    height: 20px;
+
+}
+.help{
+    color: white;
+    margin-top: 25px;
+    height: 20px;
+    transition: all;
+    transition-duration: 0.3s;
+
+}
+
+/* transition */
+.home:hover{
+  transform: translateY(-5px);
+  
+}
+.login:hover{
+    transform: translateY(-5px);
+
+}
+
+.Contacts:hover{
+    transform: translateY(-5px);
+
+}
+.help:hover{
+     transform: translateY(-5px);
+
+}
+.Hero-Name:hover{
+      transform: translateY(-5px);
+
+}
+
+#input{
+    color: white;
+    border-top: transparent;
+    border-right: transparent;
+    border-left: transparent;
+    margin-top: 200px;
+    margin-left: 70px;
+    background-color: transparent;
+    margin-top: -0px;
+    margin-left: 50px;
+    width: 200px;
+    
+}
+
+#input:hover{
+    border-top: transparent;
+    border-right: transparent;
+    border-left: transparent;
+
+}
+#input:active{
+        border-top: transparent;
+    border-right: transparent;
+    border-left: transparent;
+}
+
+#main{
+    background: linear-gradient(blue , black);
+    width: 300px;
+    height: 100%;
+    position: absolute;
+    left: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+#box{
+    background: linear-gradient(blue,black);
+}
+.Welcome-text{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+}
+#pin{
+    font-weight: 800;
+    font-size: larger;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+
+button{
+    width: 100px;
+    height: 50px;
+    margin-top: 100px;
+    font-size: larger;
+    background: linear-gradient(to right, green , silver);
+    transition-duration: 0.3s;
+    border-radius: 25%;
+}
+button:hover{
+    transform: translateY(-5px);
+
+}
